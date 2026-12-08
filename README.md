@@ -74,11 +74,20 @@
 
 ## 🎓 Education
 
-| Qualification | Institution / Board | Year | Score |
-|---|---|---:|---:|
-| B.Tech — Information Technology | Sridevi Women's Engineering College | 2021–2025 | 7.33 CGPA |
-| Intermediate | Board of Intermediate Education | 2021 | 81.00% |
-| SSC | Board of Secondary Education | 2019 | 8.50 CGPA |
+### B.Tech — Information Technology
+- **Institution:** Sridevi Women's Engineering College
+- **Duration:** 2021–2025
+- **CGPA:** 7.33
+
+### Intermediate
+- **Board:** Board of Intermediate Education
+- **Year:** 2021
+- **Percentage:** 81.00%
+
+### SSC
+- **Board:** Board of Secondary Education
+- **Year:** 2019
+- **CGPA:** 8.50
 
 ---
 
